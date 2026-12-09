@@ -432,11 +432,7 @@ export const seed: Content = {
       { title: "Drosme garšās", text: "Klasiskā amerikāņu virtuve ar pašu receptēm un drosmīgām kombinācijām." },
       { title: "Neatlaidība", text: "Sākām pandēmijas laikā un neapstājāmies — tagad esam četrās pilsētās." },
     ],
-    team: [
-      { name: "Edgars", role: "[AMATS]", image: "" },
-      { name: "Kristaps", role: "[AMATS]", image: "" },
-      { name: "Jānis", role: "[AMATS]", image: "" },
-    ],
+    team: [],
     button: { label: "Atrodi tuvāko Uguni", href: "/lokacijas" },
   },
   footer: {
