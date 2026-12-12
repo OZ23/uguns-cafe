@@ -452,6 +452,8 @@ export const seed: Content = {
     contacts: [
       { label: "Pasākumi: +371 27 776 006", href: "tel:+37127776006" },
       { label: "Rīga: +371 28 555 617", href: "tel:+37128555617" },
+      { label: "Ādaži: +371 22 723 227", href: "tel:+37122723227" },
+      { label: "Ikšķile: +371 20 336 142", href: "tel:+37120336142" },
       { label: "Ogre: +371 20 642 777", href: "tel:+37120642777" },
     ],
     copyright: "© 2026 Uguns Cafe",
